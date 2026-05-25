@@ -1,0 +1,15 @@
+{
+  "name": "rapid-ventures",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:tradie": "npm run dev -w tradie-rescue",
+    "dev:astro": "npm run dev -w astro-insights",
+    "dev:claims": "npm run dev -w claims-court",
+    "dev:blind": "npm run dev -w blind-drop",
+    "build": "npm run -ws build"
+  }
+}
